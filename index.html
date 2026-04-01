@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact — Marnic Van Heurck</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="assets/images/logo_mvh.png" alt="MVH Logo"/>
+        <span>Marnic Van Heurck</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="portfolio.html">Projecten</a></li>
+          <li class="nav-item"><a class="nav-link" href="marnic.html">Over mij</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <div class="container">
+      <h1>Contact</h1>
+      <p>Neem gerust contact met mij op.</p>
+    </div>
+  </header>
+
+  <!-- CONTACT SECTION -->
+  <main>
+    <section class="contact-section">
+      <div class="container">
+        <div class="row g-5">
+
+          <!-- Contactformulier -->
+          <div class="col-lg-7">
+            <h2 class="section-title">Stuur een bericht</h2>
+            <p class="section-subtitle">Vul het formulier in en ik neem zo snel mogelijk contact op.</p>
+
+            <div class="contact-card">
+              <div class="row">
+                <div class="col-sm-6">
+                  <label for="voornaam">Voornaam</label>
+                  <input type="text" id="voornaam" name="voornaam" placeholder="Jouw voornaam"/>
+                </div>
+                <div class="col-sm-6">
+                  <label for="naam">Naam</label>
+                  <input type="text" id="naam" name="naam" placeholder="Jouw achternaam"/>
+                </div>
+              </div>
+
+              <label for="email">E-mailadres</label>
+              <input type="email" id="email" name="email" placeholder="jouw@email.be"/>
+
+              <label for="onderwerp">Onderwerp</label>
+              <select id="onderwerp" name="onderwerp">
+                <option value="">— Kies een onderwerp —</option>
+                <option value="stage">Stageaanvraag</option>
+                <option value="samenwerking">Samenwerking</option>
+                <option value="project">Vraag over een project</option>
+                <option value="algemeen">Algemeen</option>
+              </select>
+
+              <label for="bericht">Bericht</label>
+              <textarea id="bericht" name="bericht" placeholder="Schrijf hier jouw bericht..."></textarea>
+
+              <button type="button" class="btn-submit">Verstuur bericht <i class="fa fa-paper-plane ms-2"></i></button>
+            </div>
+          </div>
+
+          <!-- Contactinfo -->
+          <div class="col-lg-5">
+            <h2 class="section-title">Contactgegevens</h2>
+            <p class="section-subtitle">Of bereik mij via onderstaande kanalen.</p>
+
+            <div style="margin-top:1.5rem;">
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa fa-envelope"></i></div>
+                <div class="contact-info-text">
+                  <strong>E-mail</strong>
+                  marnic.vanheurck@student.ap.be
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa fa-map-marker-alt"></i></div>
+                <div class="contact-info-text">
+                  <strong>School</strong>
+                  AP Hogeschool Antwerpen<br/>Lange Nieuwstraat 101, Antwerpen
+                </div>
+              </div>
+
+              <div class="contact-info-item">
+                <div class="contact-info-icon"><i class="fa fa-graduation-cap"></i></div>
+                <div class="contact-info-text">
+                  <strong>Opleiding</strong>
+                  Graduaat IoT (Internet of Things)<br/>Academiejaar 2025–2026
+                </div>
+              </div>
+            </div>
+
+            <!-- Kleurenpalet info box -->
+            <div style="background:var(--white); border-radius:var(--radius); padding:1.5rem; box-shadow:var(--shadow); margin-top:2rem;">
+              <h3 style="color:var(--petrol); font-size:1rem; margin-bottom:1rem;">Kleurenpalet</h3>
+              <div style="display:flex; gap:0.8rem; align-items:center; margin-bottom:0.7rem;">
+                <div style="width:36px; height:36px; border-radius:6px; background:#1A6B8A; flex-shrink:0;"></div>
+                <span style="font-size:0.9rem;"><strong>Petrolblauw</strong> — #1A6B8A</span>
+              </div>
+              <div style="display:flex; gap:0.8rem; align-items:center; margin-bottom:0.7rem;">
+                <div style="width:36px; height:36px; border-radius:6px; background:#F4F4F4; border:1px solid #ddd; flex-shrink:0;"></div>
+                <span style="font-size:0.9rem;"><strong>Lichtgrijs</strong> — #F4F4F4</span>
+              </div>
+              <div style="display:flex; gap:0.8rem; align-items:center;">
+                <div style="width:36px; height:36px; border-radius:6px; background:#E8734A; flex-shrink:0;"></div>
+                <span style="font-size:0.9rem;"><strong>Terracottaoranje</strong> — #E8734A</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p>© 2026 Marnic Van Heurck — Graduaat IoT — AP Hogeschool Antwerpen</p>
+      <p style="margin-top:0.4rem;"><a href="contact.html">Contact opnemen</a></p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
